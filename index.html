@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>brandù</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="brandù — independent brand and digital studio. Branding, design and web for ambitious brands. Get in touch at tomas@brandu.lt.">
+<meta name="keywords" content="brandù, brandu, brand agency, digital agency, design studio, branding, brand identity, logo design, web design, graphic design, digital marketing, Vilnius, Lithuania, prekės ženklas, dizainas, internetinės svetainės, skaitmeninė rinkodara, Tomas Šiurna">
+<meta name="author" content="Tomas Šiurna">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://brandu.lt/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="brandù">
+<meta property="og:title" content="brandù — brand & digital studio">
+<meta property="og:description" content="Independent brand and digital studio. Branding, design and web for ambitious brands.">
+<meta property="og:url" content="https://brandu.lt/">
+<meta property="og:image" content="https://brandu.lt/ios.png">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="brandù — brand & digital studio">
+<meta name="twitter:description" content="Independent brand and digital studio. Branding, design and web for ambitious brands.">
+<meta name="twitter:image" content="https://brandu.lt/ios.png">
+
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon-precomposed" href="ios.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://use.typekit.net/nkk2ivh.css">
+<style>
+  :root{
+    --ink: #fafafa;
+    --accent-1: #ff4ddb;
+    --accent-2: #8b5cf6;
+  }
+
+  *{ box-sizing: border-box; margin: 0; padding: 0; }
+  html, body{ height: 100%; }
+
+  body{
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+  }
+  /* keep the email usable */
+  .email{ -webkit-user-select: text; -moz-user-select: text; user-select: text; }
+
+  body{
+    font-family: 'Public Sans', sans-serif;
+    color: var(--ink);
+    background: #1a1919;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    position: relative;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Animated base gradient */
+  .bg{
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background: linear-gradient(65deg, #4a4a4a 0%, #2a2828 45%, #1a1919 100%);
+    background-size: 200% 200%;
+    animation: shift 24s ease-in-out infinite alternate;
+  }
+  @keyframes shift{
+    0%   { background-position: 0% 0%; }
+    100% { background-position: 100% 100%; }
+  }
+
+  /* Drifting accent blooms */
+  .glow{
+    position: fixed;
+    inset: -25%;
+    z-index: 1;
+    pointer-events: none;
+    filter: blur(70px);
+    opacity: .45;
+  }
+  .glow::before,
+  .glow::after{
+    content: "";
+    position: absolute;
+    width: 55vmax;
+    height: 55vmax;
+    border-radius: 50%;
+    will-change: transform;
+  }
+  .glow::before{
+    top: -10%; left: -5%;
+    background: radial-gradient(circle at center, var(--accent-1), transparent 60%);
+    animation: drift-a 22s ease-in-out infinite alternate;
+  }
+  .glow::after{
+    bottom: -15%; right: -8%;
+    background: radial-gradient(circle at center, var(--accent-2), transparent 60%);
+    animation: drift-b 28s ease-in-out infinite alternate;
+  }
+  @keyframes drift-a{
+    from{ transform: translate3d(0,0,0) scale(1); }
+    to{ transform: translate3d(12vw, 8vh, 0) scale(1.15); }
+  }
+  @keyframes drift-b{
+    from{ transform: translate3d(0,0,0) scale(1.1); }
+    to{ transform: translate3d(-10vw, -6vh, 0) scale(.9); }
+  }
+
+  main{
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 8vw 24px;
+    max-width: 720px;
+  }
+
+  /* Wordmark filled with the brand gradient video */
+  .logo{
+    width: clamp(200px, 36vw, 360px);
+    aspect-ratio: 1056.2 / 283.5;
+    margin: 0 auto;
+  }
+  .logo video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    -webkit-mask: url("data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTA1Ni4yIDI4My41IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxnIGZpbGw9IiNmZmYiPgogICAgPHBhdGggZD0iTTE3Mi40LDE4NC44YzAsNTktNDAuNyw5OC42LTg5LDk4LjZjLTI2LjYsMC00Ny4yLTktNjIuOC0yNC4xTDEuNCwyODAuN0gwVjEwLjRMMzEsMGgxLjR2MTIxLjFjMTYuOS0xNy45LDM3LjYtMjksNjEuNC0yOUMxMzguNiw5Mi4xLDE3Mi40LDEzMC40LDE3Mi40LDE4NC44eiBNMTM3LjIsMTg3LjljMC01Ni4yLTIyLjgtODQuNS01My44LTg0LjVjLTE3LjIsMC0zNS45LDguNi01MSwyNi41djExMy4xYzksMjEsMjYuNiwzNC44LDQ3LjksMzQuOEMxMTMuOCwyNzcuOSwxMzcuMiwyNDMuNSwxMzcuMiwxODcuOUwxMzcuMiwxODcuOXoiLz4KICAgIDxwYXRoIGQ9Ik0zMDYuOSw5NC44bC05LjYsMjUuNWMtNi0yLjYtMTIuNS00LTE5LTQuMWMtMTguNiwwLTM0LjUsMTMuNC00My4xLDMxLjd2MTMxLjRoLTMyLjdWMTAxLjdsMzAuNy05LjNoMS40djQ1LjVjMTIuOC0yNy45LDMyLjEtNDUuMiw1Ni4yLTQ1LjJDMjk2LjIsOTIuOCwzMDEuNiw5My41LDMwNi45LDk0Ljh6Ii8+CiAgICA8cGF0aCBkPSJNNDcwLDI3MXYyLjFjLTUuNSwzLjUtMTYuMiw4LjYtMjguNiw4LjZjLTIyLjEsMC0yNi41LTE2LjItMjcuMi0yNS41Yy0xNy45LDE2LjktNDIuMSwyNi42LTYzLjgsMjYuNmMtMjksMC00OC4zLTE2LjktNDguMy00Mi40YzAtMzIuMSwzMC43LTUyLjEsNzcuOS01Ny4yYzEyLjQtMS40LDIzLjUtMi4xLDMzLjgtMy4xdi0xOS43YzAtMzQuMS0xMC01Ni45LTQ0LjEtNTYuOWMtMTguNiwwLTM0LjgsNi42LTUxLjcsMjAuN2wtMy4xLTMuOGMxOC42LTE3LjIsMzcuOS0yOC4zLDY3LjYtMjguM2M0Mi40LDAsNjQuMSwyMC43LDY0LjEsNjUuMnY4OC4zYzAsMTYuNSwwLDI2LjIsMTYuOSwyNi4yQzQ2NS43LDI3MS43LDQ2Ny45LDI3MS41LDQ3MCwyNzF6IE00MTMuOCwyNDkuN3YtNjQuNWMtNDYuOSw0LjgtNzkuMywxNi4yLTc5LjMsNDkuNmMwLDI0LjEsMTUuMiwzNS41LDMzLjgsMzUuNUMzODMuMSwyNzAuNCwzOTkuNywyNjMuNSw0MTMuOCwyNDkuN3oiLz4KICAgIDxwYXRoIGQ9Ik02NTEuMSwxNTcuMnYxMjIuMWgtMzIuOFYxNTYuNmMwLTE0LjEsMC01Mi4xLTQwLjMtNTIuMWMtMTcuOSwwLTM1LjIsNy4yLTUyLjgsMjQuNXYxNTAuM2gtMzIuOFYxMDEuN2wzMS40LTkuM2gxLjR2MjkuN2MxOS4zLTE4LjYsMzkuMy0zMCw2Ni45LTMwQzYzMC40LDkyLjEsNjUxLjEsMTEyLjgsNjUxLjEsMTU3LjJ6Ii8+CiAgICA8cGF0aCBkPSJNODI5LjMsMjgyLjRsLTktMjguM2MtMTYuOSwxOC4zLTM3LjYsMjkuMy02MS43LDI5LjNjLTQ0LjgsMC03OC42LTM4LjMtNzguNi05Mi40YzAtNTksNDAuNy05OSw4OS05OWMyMCwwLDM3LjIsNi45LDUwLjcsMTlWMTAuNEw4NTEuMSwwaDEuNHYyNDhsNy42LDI0LjhMODI5LjMsMjgyLjR6IE04MTkuNywyNDYuMlYxMzIuOGMtOC42LTIxLTI2LjItMzQuOC00Ny42LTM0LjhjLTMzLjgsMC01Ni45LDM0LjEtNTYuOSw4OS43YzAsNTYuMiwyMi44LDg0LjUsNTQuMSw4NC41Qzc4Ni42LDI3Mi4xLDgwNC41LDI2My41LDgxOS43LDI0Ni4yTDgxOS43LDI0Ni4yeiIvPgogICAgPHBhdGggZD0iTTEwNTYuMiwyNzIuOGwtMzAuNyw5LjZsLTkuNy0zMHYtMC43Yy0xNi45LDE4LjMtMzkuNywzMS43LTY2LjIsMzEuN2MtMzguMywwLTU5LTIwLjctNTktNjQuOFYxMDEuN2wzMS40LTkuM2gxLjR2MTI2LjljMCwxNC4xLDAsNTIuMSw0MC4zLDUyLjFjMTcuMiwwLDM2LjktMTAuNyw1Mi4xLTI3LjZWMTAxLjdsMzEuNC05LjNoMS40djE1NS41TDEwNTYuMiwyNzIuOHoiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iOTk0LjgsNjYuNiA5MzUuOCw0LjkgOTcyLjQsNC45IDk5Ny4yLDY0LjkiLz4KICA8L2c+Cjwvc3ZnPgo=") no-repeat center / contain;
+            mask: url("data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTA1Ni4yIDI4My41IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxnIGZpbGw9IiNmZmYiPgogICAgPHBhdGggZD0iTTE3Mi40LDE4NC44YzAsNTktNDAuNyw5OC42LTg5LDk4LjZjLTI2LjYsMC00Ny4yLTktNjIuOC0yNC4xTDEuNCwyODAuN0gwVjEwLjRMMzEsMGgxLjR2MTIxLjFjMTYuOS0xNy45LDM3LjYtMjksNjEuNC0yOUMxMzguNiw5Mi4xLDE3Mi40LDEzMC40LDE3Mi40LDE4NC44eiBNMTM3LjIsMTg3LjljMC01Ni4yLTIyLjgtODQuNS01My44LTg0LjVjLTE3LjIsMC0zNS45LDguNi01MSwyNi41djExMy4xYzksMjEsMjYuNiwzNC44LDQ3LjksMzQuOEMxMTMuOCwyNzcuOSwxMzcuMiwyNDMuNSwxMzcuMiwxODcuOUwxMzcuMiwxODcuOXoiLz4KICAgIDxwYXRoIGQ9Ik0zMDYuOSw5NC44bC05LjYsMjUuNWMtNi0yLjYtMTIuNS00LTE5LTQuMWMtMTguNiwwLTM0LjUsMTMuNC00My4xLDMxLjd2MTMxLjRoLTMyLjdWMTAxLjdsMzAuNy05LjNoMS40djQ1LjVjMTIuOC0yNy45LDMyLjEtNDUuMiw1Ni4yLTQ1LjJDMjk2LjIsOTIuOCwzMDEuNiw5My41LDMwNi45LDk0Ljh6Ii8+CiAgICA8cGF0aCBkPSJNNDcwLDI3MXYyLjFjLTUuNSwzLjUtMTYuMiw4LjYtMjguNiw4LjZjLTIyLjEsMC0yNi41LTE2LjItMjcuMi0yNS41Yy0xNy45LDE2LjktNDIuMSwyNi42LTYzLjgsMjYuNmMtMjksMC00OC4zLTE2LjktNDguMy00Mi40YzAtMzIuMSwzMC43LTUyLjEsNzcuOS01Ny4yYzEyLjQtMS40LDIzLjUtMi4xLDMzLjgtMy4xdi0xOS43YzAtMzQuMS0xMC01Ni45LTQ0LjEtNTYuOWMtMTguNiwwLTM0LjgsNi42LTUxLjcsMjAuN2wtMy4xLTMuOGMxOC42LTE3LjIsMzcuOS0yOC4zLDY3LjYtMjguM2M0Mi40LDAsNjQuMSwyMC43LDY0LjEsNjUuMnY4OC4zYzAsMTYuNSwwLDI2LjIsMTYuOSwyNi4yQzQ2NS43LDI3MS43LDQ2Ny45LDI3MS41LDQ3MCwyNzF6IE00MTMuOCwyNDkuN3YtNjQuNWMtNDYuOSw0LjgtNzkuMywxNi4yLTc5LjMsNDkuNmMwLDI0LjEsMTUuMiwzNS41LDMzLjgsMzUuNUMzODMuMSwyNzAuNCwzOTkuNywyNjMuNSw0MTMuOCwyNDkuN3oiLz4KICAgIDxwYXRoIGQ9Ik02NTEuMSwxNTcuMnYxMjIuMWgtMzIuOFYxNTYuNmMwLTE0LjEsMC01Mi4xLTQwLjMtNTIuMWMtMTcuOSwwLTM1LjIsNy4yLTUyLjgsMjQuNXYxNTAuM2gtMzIuOFYxMDEuN2wzMS40LTkuM2gxLjR2MjkuN2MxOS4zLTE4LjYsMzkuMy0zMCw2Ni45LTMwQzYzMC40LDkyLjEsNjUxLjEsMTEyLjgsNjUxLjEsMTU3LjJ6Ii8+CiAgICA8cGF0aCBkPSJNODI5LjMsMjgyLjRsLTktMjguM2MtMTYuOSwxOC4zLTM3LjYsMjkuMy02MS43LDI5LjNjLTQ0LjgsMC03OC42LTM4LjMtNzguNi05Mi40YzAtNTksNDAuNy05OSw4OS05OWMyMCwwLDM3LjIsNi45LDUwLjcsMTlWMTAuNEw4NTEuMSwwaDEuNHYyNDhsNy42LDI0LjhMODI5LjMsMjgyLjR6IE04MTkuNywyNDYuMlYxMzIuOGMtOC42LTIxLTI2LjItMzQuOC00Ny42LTM0LjhjLTMzLjgsMC01Ni45LDM0LjEtNTYuOSw4OS43YzAsNTYuMiwyMi44LDg0LjUsNTQuMSw4NC41Qzc4Ni42LDI3Mi4xLDgwNC41LDI2My41LDgxOS43LDI0Ni4yTDgxOS43LDI0Ni4yeiIvPgogICAgPHBhdGggZD0iTTEwNTYuMiwyNzIuOGwtMzAuNyw5LjZsLTkuNy0zMHYtMC43Yy0xNi45LDE4LjMtMzkuNywzMS43LTY2LjIsMzEuN2MtMzguMywwLTU5LTIwLjctNTktNjQuOFYxMDEuN2wzMS40LTkuM2gxLjR2MTI2LjljMCwxNC4xLDAsNTIuMSw0MC4zLDUyLjFjMTcuMiwwLDM2LjktMTAuNyw1Mi4xLTI3LjZWMTAxLjdsMzEuNC05LjNoMS40djE1NS41TDEwNTYuMiwyNzIuOHoiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iOTk0LjgsNjYuNiA5MzUuOCw0LjkgOTcyLjQsNC45IDk5Ny4yLDY0LjkiLz4KICA8L2c+Cjwvc3ZnPgo=") no-repeat center / contain;
+  }
+
+  .subtitle{
+    font-family: ivymode, 'Public Sans', serif;
+    font-weight: 400;
+    font-size: clamp(15px, 2.4vw, 20px);
+    letter-spacing: .01em;
+    color: rgba(250,250,250,.72);
+    margin-top: clamp(22px, 4vw, 34px);
+    line-height: 1.5;
+  }
+
+  .email{
+    display: inline-block;
+    margin-top: clamp(28px, 5vw, 40px);
+    padding: 13px 28px;
+    border: 1px solid rgba(250,250,250,.35);
+    border-radius: 100px;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 15px;
+    letter-spacing: .02em;
+    transition: background .3s ease, color .3s ease, border-color .3s ease;
+  }
+  .email:hover{
+    background: var(--ink);
+    color: #1a1919;
+    border-color: var(--ink);
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .bg, .glow::before, .glow::after{ animation: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <main>
+    <div class="logo" role="img" aria-label="brandù">
+      <video autoplay loop muted playsinline>
+        <source src="front-page.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <p class="subtitle">Independent brand &amp; digital studio.</p>
+
+    <a class="email" href="mailto:tomas@brandu.lt">tomas@brandu.lt</a>
+  </main>
+</body>
+</html>
